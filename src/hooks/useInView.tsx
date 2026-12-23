@@ -6,7 +6,7 @@ interface UseInViewOptions {
 }
 
 interface UseInViewReturn {
-  ref: RefObject<HTMLElement>;
+  ref: RefObject<HTMLElement | null>;
   inView: boolean;
 }
 
